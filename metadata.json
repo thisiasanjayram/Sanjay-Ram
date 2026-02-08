@@ -1,0 +1,7 @@
+{
+  "name": "FeelsApp",
+  "description": "Transform your photos into high-quality artistic avatars using the power of Gemini. Choose from various styles like 3D Pixar-style, Cyberpunk, Sketch, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
